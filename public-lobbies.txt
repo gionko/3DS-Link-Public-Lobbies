@@ -1,13 +1,12 @@
-#updated 2026-12-04
+#updated 2026-12-05
 #titles 2026-11-03
-#lobby-rooms 79
+#lobby-rooms 78
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
 101.132.153.196:2002:MH3G MH3U
 101.132.153.196:2008:MH4G MH4U
 130.61.159.87:24872:[GER] - Animal Crossing New Leaf
 14.19.155.18:24872:CN|MHXX|出云吖测试服
 148.253.212.158:24872:txbx.eu
-168.196.221.63:24872:sla1414
 174.97.93.116:24872:[US-East] Mitzoken's Pokémon GTS
 174.97.93.116:24873:[US-East] Mitzoken's Gathering Hub
 174.97.93.116:24874:[US-East] Mitzoken's ACNL Village
