@@ -1,6 +1,6 @@
-#updated 2026-12-11
+#updated 2026-12-13
 #titles 2026-11-03
-#lobby-rooms 78
+#lobby-rooms 79
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
 101.132.153.196:2002:MH3G MH3U
 101.132.153.196:2008:MH4G MH4U
@@ -11,6 +11,7 @@
 174.97.93.116:24873:[US-East] Mitzoken's Gathering Hub
 174.97.93.116:24874:[US-East] Mitzoken's ACNL Village
 174.97.93.116:24875:[US-East] Mitzoken's Other Games Room
+178.208.233.133:24872:Xypma
 181.222.45.231:6001:[BRA] #1 Monster Hunter Brasil
 181.222.45.231:6002:[BRA] #2 Monster Hunter Brasil
 181.222.45.231:6003:[BRA] #3 Monster Hunter Brasil
