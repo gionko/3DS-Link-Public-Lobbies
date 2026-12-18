@@ -1,6 +1,6 @@
 #updated 2026-12-18
 #titles 2026-11-03
-#lobby-rooms 80
+#lobby-rooms 81
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
 101.132.153.196:2002:MH3G MH3U
 101.132.153.196:2008:MH4G MH4U
@@ -29,6 +29,7 @@
 213.64.191.6:24875:[EU] SWE TriForce
 36.151.148.10:24873:Steve's 3DS Room
 38.83.25.169:5000:NC Fiber World Tour
+42.190.143.92:64000:Hunting Tavern
 45.76.162.34:6001:[SG][PUB] Foregathering of Admirable Dundormans #1
 45.76.162.34:6002:[SG][PUB] Foregathering of Admirable Dundormans #2
 45.76.162.34:6003:[SG][PUB] Foregathering of Admirable Dundormans #3
