@@ -45,23 +45,23 @@
 45.77.62.171:6003:[FR][PUB] Foregathering of Admirable Dundormans #3
 45.77.62.171:6004:[FR][PUB] Foregathering of Admirable Dundormans #4
 60.50.37.14:64000:HuntingTavrn
-74.12.210.154:5000:[NG+] MH3U --- Low Rank Lobby 1
-74.12.210.154:5002:[NG+] MH3U --- High Rank Lobby 1 • Viens discuter •
-74.12.210.154:5003:[NG+] MH3U --- High Rank Lobby 2 →
-74.12.210.154:5004:[NG+] MH3U --- G Rank Lobby 1 ⸜(｡˃ ᵕ ˂ )⸝♡ par Frost0ne_
-74.12.210.154:5005:[NG+] MH3U --- G Rank Lobby 2
-74.12.210.154:5010:[NG+] MH4U --- Low Rank Lobby 1
-74.12.210.154:5012:[NG+] MH4U --- High Rank Lobby 1 • Viens discuter •
-74.12.210.154:5013:[NG+] MH4U --- High Rank Lobby 2 →
-74.12.210.154:5014:[NG+] MH4U --- G Rank Lobby 1 ≽(•⩊ •マ≼ par Frost0ne_
-74.12.210.154:5015:[NG+] MH4U --- G Rank Lobby 2
-74.12.210.154:5020:[NG+] MHXX --- Low Rank Lobby 1
-74.12.210.154:5022:[NG+] MHXX --- High Rank Lobby 1 • Viens discuter •
-74.12.210.154:5023:[NG+] MHXX --- High Rank Lobby 2 →
-74.12.210.154:5024:[NG+] MHXX --- G Rank Lobby 1 ฅ^>⩊<^ ฅ par Frost0ne_
-74.12.210.154:5025:[NG+] MHXX --- G Rank Lobby 2
-74.12.210.154:5030:[NG+] Animal Crossing - New Leaf --- Room 1 (๑ᵔ⤙ᵔ๑) par Frost0ne
-74.12.210.154:5031:[NG+] Animal Crossing - New Leaf --- Room 2 →
+70.52.74.71:5000:[NG+] MH3U --- Low Rank Lobby 1
+70.52.74.71:5002:[NG+] MH3U --- High Rank Lobby 1 • Viens discuter •
+70.52.74.71:5003:[NG+] MH3U --- High Rank Lobby 2 →
+70.52.74.71:5004:[NG+] MH3U --- G Rank Lobby 1 ⸜(｡˃ ᵕ ˂ )⸝♡ par Frost0ne_
+70.52.74.71:5005:[NG+] MH3U --- G Rank Lobby 2
+70.52.74.71:5010:[NG+] MH4U --- Low Rank Lobby 1
+70.52.74.71:5012:[NG+] MH4U --- High Rank Lobby 1 • Viens discuter •
+70.52.74.71:5013:[NG+] MH4U --- High Rank Lobby 2 →
+70.52.74.71:5014:[NG+] MH4U --- G Rank Lobby 1 ≽(•⩊ •マ≼ par Frost0ne_
+70.52.74.71:5015:[NG+] MH4U --- G Rank Lobby 2
+70.52.74.71:5020:[NG+] MHXX --- Low Rank Lobby 1
+70.52.74.71:5022:[NG+] MHXX --- High Rank Lobby 1 • Viens discuter •
+70.52.74.71:5023:[NG+] MHXX --- High Rank Lobby 2 →
+70.52.74.71:5024:[NG+] MHXX --- G Rank Lobby 1 ฅ^>⩊<^ ฅ par Frost0ne_
+70.52.74.71:5025:[NG+] MHXX --- G Rank Lobby 2
+70.52.74.71:5030:[NG+] Animal Crossing - New Leaf --- Room 1 (๑ᵔ⤙ᵔ๑) par Frost0ne
+70.52.74.71:5031:[NG+] Animal Crossing - New Leaf --- Room 2 →
 78.193.252.35:24873:[EU] Kelgors Public Hall
 78.193.252.35:24874:[EU] Kelgors Pokémon Center
 78.193.252.35:24875:[EU] Kelgors Festival Plaza
