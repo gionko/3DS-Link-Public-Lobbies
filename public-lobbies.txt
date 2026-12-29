@@ -1,6 +1,6 @@
-#updated 2026-12-25
+#updated 2026-12-29
 #titles 2026-11-03
-#lobby-rooms 89
+#lobby-rooms 90
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
 101.132.153.196:2002:MH3G MH3U
 101.132.153.196:2008:MH4G MH4U
@@ -54,6 +54,7 @@
 45.77.62.171:6003:[FR][PUB] Foregathering of Admirable Dundormans #3
 45.77.62.171:6004:[FR][PUB] Foregathering of Admirable Dundormans #4
 60.50.37.14:64000:HuntingTavrn
+69.14.96.70:24872:animal crossing
 70.52.74.71:5000:[NG+] MH3U --- Low Rank Lobby 1
 70.52.74.71:5002:[NG+] MH3U --- High Rank Lobby 1 • Viens discuter •
 70.52.74.71:5003:[NG+] MH3U --- High Rank Lobby 2 →
