@@ -1,6 +1,6 @@
 #updated 2026-12-29
 #titles 2026-11-03
-#lobby-rooms 90
+#lobby-rooms 87
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
 101.132.153.196:2002:MH3G MH3U
 101.132.153.196:2008:MH4G MH4U
@@ -30,8 +30,6 @@
 185.144.159.190:5000:MIAMI MIERDAS
 188.147.137.66:5000:Illit Iodrm
 188.147.137.66:5004:SenileSergos
-213.199.47.144:5005:Federacion Jura Tempest Discord
-213.199.47.144:24874:[LAT] ✦ ECOS DE ASTERA ✦
 213.64.191.6:24872:[EU] SWE MHGen
 213.64.191.6:24873:[EU] SWE Mario Kart 7
 213.64.191.6:24874:[EU] SWE MH4u
@@ -54,7 +52,6 @@
 45.77.62.171:6003:[FR][PUB] Foregathering of Admirable Dundormans #3
 45.77.62.171:6004:[FR][PUB] Foregathering of Admirable Dundormans #4
 60.50.37.14:64000:HuntingTavrn
-69.14.96.70:24872:animal crossing
 70.52.74.71:5000:[NG+] MH3U --- Low Rank Lobby 1
 70.52.74.71:5002:[NG+] MH3U --- High Rank Lobby 1 • Viens discuter •
 70.52.74.71:5003:[NG+] MH3U --- High Rank Lobby 2 →
