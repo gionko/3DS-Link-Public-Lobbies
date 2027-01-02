@@ -1,4 +1,4 @@
-#updated 2026-12-31
+#updated 2027-01-02
 #titles 2026-11-03
 #lobby-rooms 85
 # address:port:name[:secret] - made by tools/build_list.py, do not edit by hand: change manual.txt or exclude.txt
@@ -7,6 +7,7 @@
 130.61.159.87:24872:[GER] - Animal Crossing New Leaf
 14.19.155.18:24872:CN|MHXX|出云吖测试服
 148.253.212.158:24872:txbx.eu
+173.249.255.167:24873:All Purpose Pokemon Room | Yuzu-Based Pokemon Room
 174.182.110.28:24872:[USA-EAST] Neko's Hunter Party
 174.182.110.28:24873:[USA-EAST] Neko's Hunter Hub
 174.182.110.28:24874:[USA-EAST] Neko's Hunter Fleet
@@ -26,7 +27,6 @@
 181.222.45.231:6004:[BRA] #4 Monster Hunter Brasil
 181.222.45.231:6005:[BRA] #5 Monster Hunter Brasil
 181.222.45.231:6006:[BRA] #6 Monster Hunter Brasil
-184.56.91.184:24873:All Purpose Pokemon Room | Citra-Based Pokemon Room
 185.144.159.190:5000:La estrella de los imbéciles
 188.147.137.66:5000:Illit Iodrm
 188.147.137.66:5004:SenileSergos
